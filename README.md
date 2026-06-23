@@ -1,73 +1,18 @@
-Hi there, I'm Mahathi Peravali 👋
-🎯 Passionate developer focused on building clean, user-friendly, and impactful software.
-🌱 Currently learning and growing in full-stack development, cloud, and AI tools.
-💡 I enjoy solving real-world problems through code.
+# 💫 About Me:
+👋 Hi, I'm Mahathi Peravali<br><br>🎓 Computer Science Student passionate about technology and innovation.<br><br>💻 Java Full Stack Developer<br>🤖 AI & Machine Learning Enthusiast<br>🔐 Cybersecurity Learner<br>🚀 Problem Solver & Continuous Learner<br><br>🌱 Currently exploring Full Stack Development, AI/ML, Cybersecurity, and Data Structures & Algorithms while building real-world projects.
 
-🚀 About Me
-🔭 I’m currently working on: Personal and collaborative coding projects
-🌱 I’m currently learning: Advanced JavaScript, React, Node.js, and system design
-👯 I’m looking to collaborate on: Open source and beginner-friendly projects
-💬 Ask me about: Web development, GitHub, and project building
-📫 How to reach me: your-email@example.com
-⚡ Fun fact: I love turning ideas into working products
-🛠️ Tech Stack
-Languages
-JavaScript Python HTML5 CSS3
 
-Frameworks & Tools
-React Node.js Git GitHub VS Code
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mahathilakshmi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahathiperavali@gmail.com) 
 
-📌 Featured Projects
-1) Project One
-Description: Short description of your project and the problem it solves.
-🔗 Repo: project-one
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mahathiperavali&theme=date_night&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=mahathiperavali&theme=date_night&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mahathiperavali&theme=date_night&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-2) Project Two
-Description: Short description of your project and key features.
-🔗 Repo: project-two
+---
+[![](https://komarev.com/ghpvc/?username=mahathiperavali&icon=0&color=6)](https://visitcount.itsvg.in)
 
-3) Project Three
-Description: Short description of your project and your contribution.
-🔗 Repo: project-three
-
-📊 GitHub Stats
-Mahathi's GitHub stats Top Langs
-
-🌐 Connect With Me
-LinkedIn Portfolio Email
-
-Thanks for visiting my profile! ⭐️
-
-Skip to content
-mahathiperavali
-mahathiperavali-mahathiperavali
-Repository navigation
-Code
-Issues
-Pull requests
-Agents
-Actions
-Projects
-Wiki
-Security and quality
-Insights
-Settings
-Owner avatar
-mahathiperavali-mahathiperavali
-Public
-Start coding with Codespaces
-Add a README file and start coding in a secure, configurable, and dedicated development environment.
-
-Add collaborators to this repository
-Search for people using their GitHub username or email address.
-
-Quick setup — if you’ve done this kind of thing before
-or	
-https://github.com/mahathiperavali/mahathiperavali-mahathiperavali.git
-Get started by creating a new file or uploading an existing file. We recommend every repository include a README, LICENSE, and .gitignore.
-
-…or create a new repository on the command line
-echo "# mahathiperavali-mahathiperavali" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
