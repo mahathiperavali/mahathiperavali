@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Mahathi Peravali<br><br>🎓 Computer Science Student passionate about technology and innovation.<br><br>💻 Java Full Stack Developer<br>🤖 AI & Machine Learning Enthusiast<br>🔐 Cybersecurity Learner<br>🚀 Problem Solver & Continuous Learner<br><br>🌱 Currently exploring Full Stack Development, AI/ML, Cybersecurity, and Data Structures & Algorithms while building real-world projects.
+👋 Hi, I'm Mahathi Peravali<br><br>🎓 Computer Science Student passionate about technology and innovation.<br>🤖 AI & Machine Learning Enthusiast<br>🔐 Cybersecurity Learner<br>🚀 Problem Solver & Continuous Learner<br><br>🌱 Currently exploring Full Stack Development, AI/ML, Cybersecurity, and Data Structures & Algorithms while building real-world projects.
 
 
 ## 🌐 Socials:
